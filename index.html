@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tirage theme documentation</title>
+<style>
+  :root { --ink:#111; --paper:#f4f3ef; --accent:#ff4fa0; --muted:#555; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 17px/1.6 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--paper); }
+  header, main, footer { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 48px; }
+  h1 { font: 700 clamp(2.4rem,7vw,4rem)/1 Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; margin: 0 0 8px; }
+  h2 { font: 700 1.9rem/1.1 Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; margin: 56px 0 12px; border-top: 2px solid var(--ink); padding-top: 16px; }
+  h3 { font: 700 1.15rem/1.3 Arial, sans-serif; margin: 28px 0 6px; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-family: Arial, sans-serif; margin: 24px 0 0; }
+  nav a { color: var(--ink); min-height: 24px; display:inline-block; }
+  a { color: var(--ink); text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
+  code { background:#e6e4dd; padding: 1px 5px; font-size: 0.92em; }
+  table { border-collapse: collapse; width:100%; font-family: Arial, sans-serif; font-size: 0.95rem; }
+  th, td { border-bottom:1px solid #ccc; text-align:left; padding: 8px 10px 8px 0; vertical-align: top; }
+  .note { border: 2px solid var(--ink); background:#fff; padding: 12px 16px; font-family: Arial, sans-serif; }
+  footer { padding: 48px 20px 64px; color: var(--muted); font-family: Arial, sans-serif; font-size: .9rem; }
+  details { border-bottom:1px solid #ccc; padding: 10px 0; }
+  summary { cursor: pointer; font-family: Arial, sans-serif; font-weight: 700; min-height: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tirage</h1>
+  <p>Documentation for version 1.0.0. A Shopify Online Store 2.0 theme for stores that sell in limited runs: editions, countdowns, subscriptions, store pickup and a fast, accessible storefront.</p>
+  <nav aria-label="Documentation">
+    <a href="#start">Get started</a><a href="#settings">Theme settings</a><a href="#sections">Sections</a><a href="#product">Product page</a>
+    <a href="#features">Store features</a><a href="#languages">Languages</a><a href="#faq">FAQ</a><a href="#support">Support</a><a href="#changelog">Release notes</a>
+  </nav>
+</header>
+<main>
+
+<h2 id="start">Get started</h2>
+<h3>Add the theme to your store</h3>
+<p>In your Shopify admin, go to <strong>Online Store &gt; Themes</strong>, add Tirage to your theme library, then select <strong>Customize</strong>. Your original theme stays untouched until you publish Tirage.</p>
+<h3>Pick a style</h3>
+<p>Open <strong>Theme settings &gt; Colors</strong> and choose a style. Choose <em>Custom colors</em> to set the background, text, accent, text on accent and secondary text colors yourself. Keep a strong contrast between each background and its text color so every page stays readable.</p>
+<h3>Add your logo and favicon</h3>
+<p>Open <strong>Theme settings &gt; Brand</strong>. Without a logo, Tirage shows your store name as a large wordmark. The favicon should be a square image of 32 x 32 pixels or larger.</p>
+<h3>Set up navigation</h3>
+<p>Go to <strong>Content &gt; Menus</strong>. The header uses your main menu and the footer uses your footer menu. Add a link to your blog, your collections or any page there. Menus can have child links.</p>
+<h3>Build your home page</h3>
+<p>In the theme editor, open the Home page and use <strong>Add section</strong>. Every section is listed in the <a href="#sections">Sections</a> chapter.</p>
+
+<h2 id="settings">Theme settings</h2>
+<table>
+<tr><th>Group</th><th>What you can do</th></tr>
+<tr><td>Brand</td><td>Upload a logo and a favicon.</td></tr>
+<tr><td>Colors</td><td>Choose a style or set custom colors: background, text, accent, text on accent, secondary text.</td></tr>
+<tr><td>Typography</td><td>Choose the headings font and the body font from the Shopify font library, show headlines in capitals, and set the reading text size.</td></tr>
+<tr><td>Layout</td><td>Set the page width, the space between sections and the product image ratio.</td></tr>
+<tr><td>Drops and editions</td><td>Show an edition counter and a stock meter, set when a low stock message appears, show a second image on hover and show the vendor on product cards.</td></tr>
+<tr><td>Cart</td><td>Show quick add on product cards, open a side cart when a product is added, and set a free shipping threshold with a progress bar (set 0 to hide it).</td></tr>
+<tr><td>Chat and trust</td><td>Add a WhatsApp number and message, and show a floating WhatsApp button.</td></tr>
+<tr><td>Social media</td><td>Add links to Instagram, TikTok, YouTube, Facebook and Pinterest. Empty fields are hidden.</td></tr>
+</table>
+<h3>Editions</h3>
+<p>Tag a product with the prefix you set in <em>Edition tag prefix</em>, followed by a number (for example <code>edition-300</code>) to present it as a run of 300 copies. The remaining count comes from your tracked inventory. Turn on inventory tracking for the product, otherwise Tirage cannot compute the remaining count.</p>
+
+<h2 id="sections">Sections</h2>
+<table>
+<tr><th>Section</th><th>Use it to</th></tr>
+<tr><td>Hero banner</td><td>Open a page with a large image, a headline, a button and an optional countdown. Leave <em>Drop date and time</em> empty to hide the countdown.</td></tr>
+<tr><td>Featured products</td><td>Show products from a collection.</td></tr>
+<tr><td>Featured collections</td><td>Show a list of collections.</td></tr>
+<tr><td>Image with text</td><td>Tell a story with an image, a heading, a text and an optional quote.</td></tr>
+<tr><td>Image gallery</td><td>Show a gallery of photos with captions.</td></tr>
+<tr><td>Shoppable image</td><td>Place dots on an image. Each dot opens a product.</td></tr>
+<tr><td>Scrolling text</td><td>Scroll short messages in a band, in the header group or anywhere on a page.</td></tr>
+<tr><td>Newsletter</td><td>Collect email addresses. Submissions appear in your Shopify customers list.</td></tr>
+<tr><td>Columns, FAQ, Testimonials, Logo list, Video, Rich text, Contact form, Custom liquid</td><td>Build content pages and landing pages.</td></tr>
+</table>
+<p>Header, footer, cart drawer, quick view, predictive search and the template sections (product, collection, search, blog, article, cart, 404, password page) are configured from their own entries in the theme editor.</p>
+
+<h2 id="product">Product page</h2>
+<p>The product page is built from blocks that you can reorder: title, price, edition counter, variant picker, subscription options, store pickup availability, WhatsApp order button, trust points, size guide, quantity, buy buttons, description, SKU, collapsible tab, text, custom liquid, and app blocks.</p>
+<ul>
+<li><strong>Variants:</strong> options show as buttons, and sold-out variants are marked. Color options that use Shopify swatches show their swatches on product cards.</li>
+<li><strong>Subscription options:</strong> appears when a subscription app has attached selling plans to the product.</li>
+<li><strong>Store pickup availability:</strong> shows where the selected variant can be picked up. Add an address to the location and turn on pickup in <em>Settings &gt; Shipping and delivery &gt; Local pickup</em>.</li>
+<li><strong>Gift cards:</strong> gift card products offer recipient fields. The gift card page shows the balance, the code, a QR code and an Add to Apple Wallet button.</li>
+<li><strong>Media:</strong> images, videos and 3D models are supported, including in quick view.</li>
+</ul>
+
+<h2 id="features">Store features</h2>
+<ul>
+<li>Filtering and sorting on collection and search pages. Filters are configured in the Shopify Search &amp; Discovery app.</li>
+<li>Predictive search, quick add, quick view and a side cart with a free shipping progress bar.</li>
+<li>Country and language selectors in the footer, and the customer account menu in the header.</li>
+<li>Blog with comments. Turn comments on for a blog in <em>Content &gt; Blog posts &gt; Manage blogs</em>.</li>
+<li>Password page, 404 page and gift card page.</li>
+<li>Follow on Shop and accelerated checkout buttons, when you enable them in your store.</li>
+<li>Unit prices, tax and shipping notes, and payment terms, when your store has them set up.</li>
+</ul>
+
+<h2 id="languages">Languages</h2>
+<p>Tirage ships with English and French. Add a language in <em>Settings &gt; Languages</em>, then translate the theme text in the theme editor with <em>Edit default theme content</em> or with a translation app.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<details><summary>Why is my edition counter missing?</summary><p>Check that the product has the edition tag with a number, that <em>Show edition counter and stock meter</em> is on, and that inventory tracking is on for the product.</p></details>
+<details><summary>Why is there no countdown on my home page?</summary><p>The countdown only shows when the Hero banner has a drop date. Use the format <code>2026-12-12T18:00:00+01:00</code>: date, time and time zone. When the date passes, the countdown is replaced by a short message that says the drop is live.</p></details>
+<details><summary>Why can't I see store pickup on a product?</summary><p>Pickup needs three things: pickup turned on for the location, a full address on that location, and tracked stock at the location.</p></details>
+<details><summary>Why do I not see filters on my collection page?</summary><p>Filters come from the Shopify Search &amp; Discovery app. Install it and choose the filters to show.</p></details>
+<details><summary>How do I change fonts?</summary><p>Open <em>Theme settings &gt; Typography</em> and choose a font for headings and one for the body text.</p></details>
+<details><summary>How do I turn on blog comments?</summary><p>Go to <em>Content &gt; Blog posts &gt; Manage blogs</em>, open the blog, and choose to allow comments, with or without moderation.</p></details>
+<details><summary>How do I remove the WhatsApp button?</summary><p>Turn off <em>Show a floating WhatsApp button</em> in <em>Theme settings &gt; Chat and trust</em>, and remove the WhatsApp order button block from the product page.</p></details>
+<details><summary>Can I edit the theme code?</summary><p>Yes, but duplicate your theme first. Code changes are not covered by support, and we recommend that you hire a Shopify Partner for them.</p></details>
+<details><summary>How do I update the theme?</summary><p>Add the new version from the Theme Store to your library, then copy your content and settings. Duplicate your live theme first to keep a backup.</p></details>
+
+<h2 id="support">Support</h2>
+<p>Email us to contact support. Include your store URL (for example <code>https://your-store.myshopify.com</code>), a description of the problem and screenshots if you can. We reply within two business days.</p>
+<p><a href="mailto:themedev7@gmail.com?subject=Tirage%20support">Contact support: themedev7@gmail.com</a></p>
+<h3>What support covers</h3>
+<p>Support covers questions about how Tirage works, its settings and any bug in the theme. It does not cover custom code, third-party apps or changes that need a developer. Custom work is offered separately and is not included in the price of the theme.</p>
+
+<h2 id="changelog">Release notes</h2>
+<h3>1.0.0</h3>
+<ul>
+<li>First release: editions and countdown, subscriptions, store pickup, gift card page with QR code, filtering and sorting on collection and search pages, quick view and quick add, side cart, predictive search, localization selectors, blog comments, English and French.</li>
+</ul>
+</main>
+<footer>Tirage 1.0.0. Documentation last updated November 2026.</footer>
+</body>
+</html>
